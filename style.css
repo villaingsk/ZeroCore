@@ -1,0 +1,137 @@
+﻿/*
+Theme Name: zerocore
+Theme URI: https://zerocore.com
+Author: Tom Usborne
+Author URI: https://zerocore.com/about
+Description: zerocore is a lightweight WordPress theme built with a focus on speed and usability. Performance is important to us, which is why a fresh zerocore install adds less than 10kb (gzipped) to your page size. We take full advantage of the block editor (Gutenberg), which gives you more control over creating your content. If you use page builders, zerocore is the right theme for you. It is completely compatible with all major page builders, including Beaver Builder and Elementor. Thanks to our emphasis on WordPress coding standards, we can boast full compatibility with all well-coded plugins, including WooCommerce. zerocore is fully responsive, uses valid HTML/CSS, and is translated into over 25 languages by our amazing community of users. A few of our many features include 60+ color controls, powerful dynamic typography, 5 navigation locations, 5 sidebar layouts, dropdown menus (click or hover), and 9 widget areas. Learn more and check out our powerful premium version at https://zerocore.com
+Version: 1.0.0
+Requires at least: 6.5
+Tested up to: 6.9
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: zerocore
+Tags: two-columns, three-columns, one-column, right-sidebar, left-sidebar, footer-widgets, blog, e-commerce, flexible-header, full-width-template, buddypress, custom-header, custom-background, custom-menu, custom-colors, sticky-post, threaded-comments, translation-ready, rtl-language-support, featured-images, theme-options
+
+zerocore, Copyright 2014-2025 EDGE22 Studios LTD.
+zerocore is distributed under the terms of the GNU GPL
+
+zerocore is based on Underscores http://underscores.me/, (C) 2012-2025 Automattic, Inc.
+
+Actual CSS can be found in /assets/css/ folder.
+*/
+/* Comment */
+.comments-area {
+    border: 0px solid #f1f1f1;
+    padding: 40px !important;
+    border-radius: 8px;
+    margin-top: 25px;
+    font-size: 14px;
+    background: #fff !important;
+}
+
+.comment-content {
+    padding: 0;
+    border: none;
+    margin: 8px 0;
+    padding: 10px 0 !Important;
+    border-radius: 8px;
+}
+
+.comment-content p {
+    margin-bottom: 10px;
+    line-height: 21px;
+}
+
+.comment-list .reply a {
+    border-radius: 20px;
+    padding: 2px 10px;
+    border: 1px solid #f1f1f1;
+}
+
+.comment-list article {
+    border: none;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.comment-list li.depth-1 {
+    border: 1px solid #f1f1f1 !important;
+    padding: 20px !important;
+    border-radius: 8px !important;
+}
+
+.comment .children {
+    padding-left: 30px;
+    margin: 20px 0 20px 20px !important;
+    border-left: 0 dotted rgba(0, 0, 0, .09) !important;
+    border-bottom: none !important;
+}
+
+.comment-respond {
+    margin-top: 40px;
+}
+
+input[type=email],
+input[type=number],
+input[type=password],
+input[type=search],
+input[type=tel],
+input[type=text],
+input[type=url],
+select,
+textarea {
+    border: 1px solid #f1f1f1 !important;
+    border-radius: 5px !important;
+    padding: 10px 15px !important;
+    margin: 0 0 10px !important;
+    width: 100%;
+}
+
+.comments-area .form-submit input.submit {
+    border-radius: 8px !important;
+    background: var(--accent) !important;
+    padding: 10px 35px !important;
+}
+
+.comment-form-cookies-consent {
+    font-size: 12px;
+    line-height: 18px;
+}
+
+.comment-list li.depth-1 {
+    border-bottom: 0px solid #f1f1f1;
+    margin-bottom: 20px;
+}
+
+h3.comments-title {
+    font-size: 18px;
+}
+
+.comment-meta .avatar {
+    padding-top: 1px;
+}
+
+.comments-area footer.comment-meta {
+    display: block;
+    grid-template-columns: 30px 1fr;
+    grid-gap: 10px;
+}
+
+.comments-area footer.comment-meta img.avatar {
+    display: none;
+}
+
+.entry-meta.comment-metadata {
+    margin-top: -1.5px;
+}
+
+.entry-meta.comment-metadata a {
+    color: #000;
+    opacity: 0.5;
+}
+
+.comment-content {
+    margin: 10px 0;
+    border: 0px solid #f1f1f1;
+}
